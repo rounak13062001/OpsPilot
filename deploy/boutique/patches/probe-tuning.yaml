@@ -1,0 +1,20 @@
+spec:
+  template:
+    spec:
+      containers:
+      - name: server
+        startupProbe:
+          grpc:
+            port: 8080
+          periodSeconds: 5
+          failureThreshold: 30
+        livenessProbe:
+          grpc:
+            port: 8080
+          periodSeconds: 10
+          timeoutSeconds: 5
+        readinessProbe:
+          grpc:
+            port: 8080
+          periodSeconds: 10
+          timeoutSeconds: 5
