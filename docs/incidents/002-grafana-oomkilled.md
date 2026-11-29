@@ -47,7 +47,7 @@ Applied with:
 `helm upgrade monitoring prometheus-community/kube-prometheus-stack -n monitoring -f deploy/monitoring/values.yaml`
 
 ## Result
-Pending verification: new Grafana pod expected `3/3 Running` with 0 restarts.
+Grafana pod 3/3 Running with 0 restarts after helm upgrade.
 
 ## Follow-ups
 - Treat resource limits as hypotheses to be checked against real usage, not
